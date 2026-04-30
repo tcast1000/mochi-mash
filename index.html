@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mochi Mash! もちもち</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+
+    <div id="start-screen" class="overlay">
+      <div class="title-wrapper">
+        <h1>もちもち</h1>
+        <h2>Mochi Mash!</h2>
+      </div>
+      <p class="subtitle">Pound the mochi as fast as you can!</p>
+      <div class="instructions">
+        <span class="key-hint">Click</span> or press <span class="key-hint">Space</span>
+      </div>
+      <button id="start-btn">Start Pounding!</button>
+    </div>
+
+    <div id="countdown-screen" class="overlay hidden">
+      <div id="countdown-number"></div>
+    </div>
+
+    <div id="gameover-screen" class="overlay hidden">
+      <div id="rating-icon"></div>
+      <h2 id="rating-text"></h2>
+      <div id="final-score"></div>
+      <div id="final-cps"></div>
+      <div id="leaderboard">
+        <h3>Leaderboard</h3>
+        <ol id="leaderboard-list"></ol>
+      </div>
+      <button id="replay-btn">Pound Again!</button>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div id="timer-container">
+        <div id="timer-bar-bg">
+          <div id="timer-bar"></div>
+        </div>
+        <div id="timer-text">30.00</div>
+      </div>
+      <div id="score-container">
+        <div id="score-label">Hits</div>
+        <div id="score-value">0</div>
+      </div>
+      <div id="action-indicator"></div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
